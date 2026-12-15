@@ -3,10 +3,10 @@ const button = document.getElementById("shakeButton");
 const button2 = document.getElementById("waspButton");
 const button3 = document.getElementById("nightButton");
 
-
 const fire = document.getElementById("fire");
 const Wasp = document.getElementById("wasp");
 const Night = document.getElementById("night");
+
 
 function test() {
     button.classList.remove("shake");
@@ -41,19 +41,15 @@ function wasp() {
     void Wasp.offsetWidth;
 
     Wasp.classList.add("wasp");
-    Wasp.classList.add("wasp");
-    Wasp.classList.add("wasp");
-
-
 }
 
+
 function night() {
+    Night.classList.remove("night");
 
     void Night.offsetWidth;
 
     Night.classList.add("night");
-
-
 }
 
 
@@ -70,8 +66,9 @@ button2.addEventListener("click", function() {
     wasp();
 });
 
+
+// Nacht knop
 button3.addEventListener("click", function() {
     console.log("hi");
     night();
-})
-
+});

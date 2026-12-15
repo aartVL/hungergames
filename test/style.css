@@ -27,25 +27,41 @@
     align-items: center;
     gap: 20px;
     overflow: hidden;
-
 }
 
 .night {
+    animation: night 2s forwards;
+}
+
+@keyframes night {
+    from {
+        background-color: white;
+    }
+
+    to {
+        background-color: #372a2a;
+    }
+}
+
+/* Fireball */
+
+#fire {
+    position: fixed;
+    width: 50px;
     height: 50px;
     background-color: #d1480d;
     border-radius: 50%;
-    left: 100%;
-
+    left: 50%;
+    top: -60px;
 }
 
 .fireball {
-    display: block ;
+    display: block;
     animation: fireball 1s linear forwards;
 }
 
 @keyframes fireball {
     from {
-
         top: -60px;
     }
 
@@ -54,19 +70,17 @@
         top: 100vh;
     }
 }
-
-/* Wesp */
+/* Wasp */
 
 #wasp {
     position: fixed;
     font-size: 40px;
     left: 500%;
     top: 50%;
-
 }
 
 .wasp {
-    display: block ;
+    display: block;
     animation: wasp 2s linear forwards;
 }
 
@@ -96,17 +110,3 @@
         left: 50%;
     }
 }
-
-@keyframes night {
-    from {
-        background-color: #ffffff;
-    }
-
-    to{
-        background-color: #372a2a;
-    }
-
-}
-
-
-
